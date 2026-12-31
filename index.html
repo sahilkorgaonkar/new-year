@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE FIVE ✨ | A New Year Together</title>
+<meta name="description" content="Five friends. Countless memories. One more year of adventures. Welcome 2027! 🥂✨">
+<link rel="canonical" href="https://sahilkorgaonkar.github.io/new-year/">
+<!-- Link preview: WhatsApp, Facebook and others -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE FIVE">
+<meta property="og:title" content="THE FIVE ✨ | A New Year Together">
+<meta property="og:description" content="Five friends. Countless memories. One more year of adventures. Welcome 2027! 🥂✨">
+<meta property="og:url" content="https://sahilkorgaonkar.github.io/new-year/">
+<meta property="og:image" content="https://sahilkorgaonkar.github.io/new-year/new-year-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="THE FIVE, 2027, A New Year Together: golden fireworks over an emerald night city">
+<!-- Link preview: X (Twitter) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="THE FIVE ✨ | A New Year Together">
+<meta name="twitter:description" content="Five friends. Countless memories. One more year of adventures. Welcome 2027! 🥂✨">
+<meta name="twitter:image" content="https://sahilkorgaonkar.github.io/new-year/new-year-preview.png">
+<meta name="twitter:image:alt" content="THE FIVE, 2027, A New Year Together: golden fireworks over an emerald night city">
+<meta name="claude:search" content="A one-page animated New Year 2027 greeting for a group of friends. You open a glowing gift box, then scroll through fireworks over a night city, a friendship message, a framed group photo, five wishes on paper lanterns and a champagne toast finale. Midnight blue, purple and gold. Also: greeting card, e-card, new year wish website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1036">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Yeseva+One&display=swap">
+<style>
+:root{--night:#0b1036;--plum:#3b1a66;--gold:#f6cf7a;--deep:#d99a3a;--cream:#fff3d9;--ink:#2b1248}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:dark;background:var(--night);color:var(--cream);font:400 17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+body.shut{overflow:hidden}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5.4vw,52px)}
+p{margin:0;text-wrap:pretty}
+.backdrop{position:fixed;inset:0;z-index:-2;background:radial-gradient(90% 60% at 50% 108%,#7a3a8c 0,#0000 70%),radial-gradient(70% 50% at 12% 0,#2b2478 0,#0000 70%),linear-gradient(#0b1036,#1c1450 55%,#3b1a66)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{z-index:-1}#front{z-index:30}
+main{overflow-x:clip}
+section{position:relative;text-align:center;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="shut">
+<div class="backdrop"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<style>
+#gate{position:fixed;inset:0;z-index:20;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center;overflow:auto;background:radial-gradient(60% 50% at 50% 42%,#6a35957a,#0000),linear-gradient(#0b1036e6,#1c1450d9 60%,#3b1a66e6);transition:opacity 1s .75s,visibility 0s 1.75s}
+#gate svg{width:min(300px,68vw,42vh);overflow:visible}
+#gate h2{font-size:clamp(30px,5.6vw,50px);max-width:15em}
+#gate p{max-width:30em;color:#e6d9f5;font-size:18px}
+#gate h2,#gate p,#gate button{animation:rise 1s both}
+#gate p{animation-delay:.25s}#gate button{animation-delay:.5s}
+#gate button{margin-top:14px;min-height:58px;padding:14px 30px;border:0;border-radius:99px;cursor:pointer;position:relative;overflow:hidden;font:700 16px/1.3 Figtree,system-ui,sans-serif;letter-spacing:.03em;color:var(--ink);background:linear-gradient(#ffe9b0,#f6cf7a 45%,#e0a344);box-shadow:0 0 0 5px #f6cf7a2e,0 10px 44px #f6cf7a73,inset 0 1px #fff}
+#gate button::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#0000 40%,#ffffffb3 50%,#0000 60%);transform:translateX(-100%);animation:sweep 3.6s 1.5s infinite}
+#gate button:hover{background:linear-gradient(#fff3cf,#ffdc8f 45%,#edb457)}
+#gate button:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.box{transform-box:fill-box;transform-origin:50% 100%;animation:wiggle 4.5s 1.5s infinite}
+.lid{transition:transform .9s cubic-bezier(.2,.9,.3,1),opacity .5s .5s}
+.beam{opacity:0;transform-origin:150px 150px;transform:scaleY(.2);transition:opacity .4s,transform .9s}
+.star{transform-box:fill-box;transform-origin:center;animation:twinkle 2.6s infinite}
+#gate.open{opacity:0;visibility:hidden}
+#gate.open .lid{transform:translate(50px,-130px) rotate(24deg);opacity:0}
+#gate.open .beam{opacity:1;transform:none}
+#gate.open .box{animation:none}
+@media(max-width:600px){#gate button{padding-inline:18px;font-size:14.5px;letter-spacing:0}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes sweep{35%,100%{transform:translateX(100%)}}
+@keyframes wiggle{0%,82%,100%{transform:none}85%,91%{transform:rotate(-2.5deg)}88%,94%{transform:rotate(2.5deg)}}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.6)}}
+</style>
+<div id="gate">
+  <svg viewBox="0 0 300 270" aria-hidden="true">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c4"/><stop offset=".5" stop-color="#f6cf7a"/><stop offset="1" stop-color="#cf8d30"/></linearGradient>
+      <linearGradient id="bx" x1="0" x2="1"><stop stop-color="#8a4bc4"/><stop offset="1" stop-color="#4c2390"/></linearGradient>
+      <linearGradient id="ld" x1="0" x2="1"><stop stop-color="#a463dc"/><stop offset="1" stop-color="#5e2ea6"/></linearGradient>
+      <linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#fff0c4"/><stop offset="1" stop-color="#f6cf7a" stop-opacity="0"/></linearGradient>
+      <radialGradient id="ha"><stop stop-color="#f6cf7a" stop-opacity=".5"/><stop offset="1" stop-color="#f6cf7a" stop-opacity="0"/></radialGradient>
+      <path id="st" d="M0-14Q2-2 14 0Q2 2 0 14Q-2 2-14 0Q-2-2 0-14Z"/>
+    </defs>
+    <circle cx="150" cy="165" r="150" fill="url(#ha)"/>
+    <ellipse cx="150" cy="257" rx="104" ry="10" fill="#080a26" opacity=".55"/>
+    <path class="beam" d="M72 150L-10-60H310L228 150Z" fill="url(#bm)"/>
+    <g class="box">
+      <path d="M68 142H232V246Q232 254 224 254H76Q68 254 68 246Z" fill="url(#bx)"/>
+      <path d="M68 142H232V156H68Z" fill="#2b1248" opacity=".45"/>
+      <path d="M134 142H166V254H134Z" fill="url(#g)"/>
+      <g fill="#fff0c4" opacity=".55"><use href="#st" transform="translate(98 188) scale(.5)"/><use href="#st" transform="translate(112 228) scale(.35)"/><use href="#st" transform="translate(203 178) scale(.35)"/><use href="#st" transform="translate(196 220) scale(.55)"/></g>
+      <g class="lid">
+        <rect x="56" y="110" width="188" height="36" rx="7" fill="url(#ld)"/>
+        <path d="M130 110H170V146H130Z" fill="url(#g)"/>
+        <path d="M150 108C120 104 78 96 84 68C90 44 134 66 150 108Z" fill="url(#g)"/>
+        <path d="M150 108C180 104 222 96 216 68C210 44 166 66 150 108Z" fill="url(#g)"/>
+        <path d="M144 100C124 96 100 88 102 76C106 66 130 80 144 100ZM156 100C176 96 200 88 198 76C194 66 170 80 156 100Z" fill="#a8651d" opacity=".6"/>
+        <rect x="138" y="92" width="24" height="22" rx="8" fill="#ffe9b0"/>
+      </g>
+    </g>
+    <g fill="#ffe9b0">
+      <g transform="translate(40 92)"><use class="star" href="#st"/></g>
+      <g transform="translate(92 26) scale(.7)"><use class="star" href="#st" style="animation-delay:-.6s"/></g>
+      <g transform="translate(152 6) scale(1.2)"><use class="star" href="#st" style="animation-delay:-1.2s"/></g>
+      <g transform="translate(214 30) scale(.7)"><use class="star" href="#st" style="animation-delay:-1.8s"/></g>
+      <g transform="translate(264 86)"><use class="star" href="#st" style="animation-delay:-2.3s"/></g>
+    </g>
+  </svg>
+  <h2>Something special is waiting for you...</h2>
+  <p>A little celebration, a little happiness, and a whole lot of good wishes!</p>
+  <button id="openBtn" type="button">OPEN YOUR NEW YEAR SURPRISE ✨</button>
+</div>
+
+<main id="main" inert>
+<style>
+#hero{min-height:92vh;min-height:92svh;padding-top:clamp(56px,11vh,130px);display:flex;flex-direction:column;align-items:center;padding-inline:0}
+h1{outline:0;width:100%}
+h1 small{display:block;font-size:clamp(30px,6.4vw,68px);letter-spacing:.03em}
+.year{display:block;position:relative;font-size:clamp(116px,29vw,350px);line-height:1;white-space:nowrap;margin-top:.02em}
+.year::before{content:"";position:absolute;inset:-12% 4%;z-index:-1;background:radial-gradient(closest-side,#f6cf7a47,#0000)}
+.year span{display:inline-block;color:var(--gold);background:linear-gradient(115deg,#d99a3a 0,#f6cf7a 22%,#fff8e2 34%,#f6cf7a 46%,#d08a35 64%,#f6cf7a 84%,#d99a3a 100%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 7s linear infinite,bob 5s ease-in-out infinite}
+.year span:nth-child(2){animation-delay:-.3s,-1.2s}.year span:nth-child(3){animation-delay:-.6s,-2.4s}.year span:nth-child(4){animation-delay:-.9s,-3.6s}.year span:nth-child(5){animation-delay:-1.2s,-4.4s}
+h1 small,.year{opacity:0;transition:opacity 1.1s}
+.lit h1 small{opacity:1}.formed .year{opacity:1}
+#city{display:block;width:100%;height:clamp(190px,31vh,330px);margin-top:auto;margin-bottom:-1px}
+.wheel{transform-origin:845px 176px;animation:turn 70s linear infinite}
+@keyframes shimmer{to{background-position:-260% 0}}
+@keyframes bob{50%{transform:translateY(-.035em)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+#lake{padding-block:clamp(56px,8vw,104px) clamp(80px,11vw,150px);background:linear-gradient(#150d3c,#2a1660b3 45%,#0000);overflow:hidden}
+#ripples{position:absolute;inset:0 0 auto;width:100%;height:190px}
+#ripples path{animation:rip 4s ease-in-out infinite alternate}
+@keyframes rip{to{opacity:.1}}
+#lake div{position:relative;max-width:800px;margin:auto;display:grid;gap:26px;text-shadow:0 1px 14px #150d3c}
+#lake p{font-size:clamp(18px,2.1vw,21px)}
+#lake .big{font:400 clamp(25px,3.9vw,38px)/1.28 "Yeseva One",Georgia,serif}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.in .rv,.rv.in{opacity:1;transform:none}
+@media(max-width:600px){#hero{padding-top:19vh}}
+.scroll-cue{position:absolute;z-index:4;left:50%;bottom:clamp(12px,2.5vh,26px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;color:#fff3d9;text-decoration:none;font:600 11px/1.2 Figtree,system-ui,sans-serif;letter-spacing:.2em;text-shadow:0 2px 12px #080a26;opacity:.92;transition:opacity .35s,transform .35s}
+.scroll-cue:hover{opacity:1;transform:translateX(-50%) translateY(2px)}
+.scroll-arrow{font:400 34px/.8 Figtree,system-ui,sans-serif;animation:scroll-bounce 1.5s ease-in-out infinite}
+@keyframes scroll-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+body.scrolled .scroll-cue{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.scroll-arrow{animation:none}}
+</style>
+<section id="hero" data-rate="1">
+  <h1 id="title" tabindex="-1" aria-label="HAPPY NEW YEAR 2027!"><small aria-hidden="true">HAPPY NEW YEAR</small><b class="year" id="year" style="font-weight:400" aria-hidden="true"><span>2</span><span>0</span><span>2</span><span>7</span><span>!</span></b></h1>
+  <svg id="city" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <a class="scroll-cue" href="#lake" aria-label="Scroll down to explore the New Year wishes">
+    <span>SCROLL TO EXPLORE</span>
+    <span class="scroll-arrow" aria-hidden="true">⌄</span>
+  </a>
+</section>
+<section id="lake" data-rate=".45">
+  <svg id="ripples" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <div>
+    <p class="big rv">New year, new beginnings, new dreams and countless opportunities.</p>
+    <p class="rv">May this year bring you happiness that never fades, success that makes you proud, adventures worth remembering and moments that make you smile.</p>
+    <p class="rv">Here's to more laughter, more crazy memories, more unforgettable moments and another beautiful year of friendship!</p>
+  </div>
+</section>
+
+<style>
+#photo{padding-block:20px clamp(90px,11vw,150px)}
+#photo h2{margin-bottom:clamp(20px,3vw,34px)}
+#lights{display:block;width:min(1120px,100%);margin:0 auto max(-34px,-3.2vw);position:relative;z-index:2;overflow:visible}
+#lights circle{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes glow{to{opacity:.35}}
+figure{position:relative;margin:0 auto;width:min(960px,100%,108vh)}
+figure::before{content:"";position:absolute;inset:-16%;z-index:-1;background:radial-gradient(closest-side,#f6cf7a66,#a463dc3d 55%,#0000);animation:breathe 5s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.55}}
+.frame{position:relative;padding:clamp(6px,1vw,10px);border-radius:10px;background:linear-gradient(135deg,#fff0c4,#d99a3a 22%,#f6cf7a 40%,#a8651d 58%,#ffe9b0 76%,#cf8d30);box-shadow:0 26px 70px #06082599}
+.mat{padding:clamp(8px,1.6vw,18px);border-radius:5px;background:#1a1147;box-shadow:inset 0 0 0 1px #a8651d,inset 0 4px 18px #05061d}
+.pic{position:relative;overflow:hidden;border-radius:2px;clip-path:circle(0 at 50% 50%);transition:clip-path 1.9s .2s cubic-bezier(.6,0,.2,1)}
+.in .pic{clip-path:circle(75% at 50% 50%)}
+.pic img{display:none;width:100%;height:auto;transform:scale(1.12);transition:transform 2.6s .2s cubic-bezier(.2,.6,.2,1)}
+.in .pic img{transform:none}
+.has img{display:block}.has .soon{display:none}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#0000 42%,#fff6dd8c 50%,#0000 58%);transform:translateX(-100%)}
+.in .pic::after{transform:translateX(100%);transition:transform 1.5s 1.7s}
+.soon{display:grid;aspect-ratio:3/2;position:relative;background:linear-gradient(#1c1450,#5b2a80 70%,#b0608a)}
+.soon svg{position:absolute;inset:0;width:100%;height:100%}
+.soon span{position:absolute;inset:auto 0 7%;padding-inline:12px;font-weight:600}
+.orn{position:absolute;width:clamp(46px,8vw,84px);fill:url(#g);z-index:1;overflow:visible}
+</style>
+<section id="photo" data-rate=".4">
+  <h2 class="rv">My favourite people</h2>
+  <svg id="lights" viewBox="0 0 1120 100" aria-hidden="true"></svg>
+  <figure id="fig">
+    <svg class="orn" style="left:-3%;top:-4%" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#st"/><use href="#st" transform="translate(15 12) scale(.4)"/></svg>
+    <svg class="orn" style="right:-3%;bottom:-4%" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#st"/><use href="#st" transform="translate(-15 -12) scale(.4)"/></svg>
+    <div class="frame"><div class="mat"><div class="pic">
+      <img src="thefive.png" alt="Our group photograph" onload="this.closest('figure').classList.add('has')">
+      <div class="soon">
+        <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path d="M110 210L205 120L300 175L395 105L490 200" fill="none" stroke="#f6cf7a" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 7"/>
+          <g fill="#ffe9b0"><use href="#st" transform="translate(110 210) scale(1.7)"/><use href="#st" transform="translate(205 120) scale(2)"/><use href="#st" transform="translate(300 175) scale(2.5)"/><use href="#st" transform="translate(395 105) scale(1.9)"/><use href="#st" transform="translate(490 200) scale(1.8)"/></g>
+          <path d="M0 330Q150 270 300 315T600 290V400H0Z" fill="#1a1147"/>
+        </svg>
+        <span>Our group photo goes here</span>
+      </div>
+    </div></div></div>
+  </figure>
+</section>
+
+<style>
+#wishes{padding-block:clamp(30px,5vw,70px) clamp(90px,11vw,150px)}
+#wishes ul{list-style:none;margin:clamp(44px,6vw,76px) auto 0;padding:0;max-width:1200px;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(34px,4vw,48px) clamp(12px,2vw,26px)}
+#wishes li{width:min(204px,46%);transition-delay:calc(var(--i)*.14s)}
+#wishes li:nth-child(even){margin-top:clamp(20px,4vw,52px)}
+.lan{position:relative;height:100%;min-height:clamp(250px,34vw,290px);display:grid;place-items:center;padding:34px clamp(13px,1.6vw,22px) 58px;color:var(--ink);font-weight:600;font-size:clamp(16px,1.7vw,19px);line-height:1.38;border-radius:44% 44% 26% 26%/17% 17% 9% 9%;background:radial-gradient(70% 42% at 50% 100%,#fffbe9,#fff0c400),linear-gradient(90deg,#a84a1f59,#0000 22% 78%,#a84a1f59),linear-gradient(#f3a95c,#ffd488 45%,#ffe9b0);box-shadow:0 0 60px #f6b45f66,0 0 14px #ffe0a073;transform-origin:50% -30px;animation:sway 6s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-1.7s)}
+.lan::before{content:"";position:absolute;top:-7px;left:31%;right:31%;height:12px;border-radius:5px;background:linear-gradient(#fff0c4,#b87327)}
+.lan::after{content:"";position:absolute;bottom:-9px;left:16%;right:16%;height:13px;border-radius:4px 4px 9px 9px;background:linear-gradient(#b87327,#7a3a1c)}
+.lan svg{position:absolute;bottom:14px;left:calc(50% - 13px);width:26px}
+@keyframes sway{from{transform:rotate(-1.6deg) translateY(4px)}to{transform:rotate(1.6deg) translateY(-7px)}}
+</style>
+<section id="wishes" data-rate=".4">
+  <h2 class="rv">A Little Wish for Everyone ❤️</h2>
+  <ul id="list"></ul>
+</section>
+
+<style>
+#finale{min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;gap:20px;padding-block:60px;background:linear-gradient(#0000,#0b103673 30%,#0b103659)}
+#finale h2{font-size:clamp(40px,8.6vw,92px);color:var(--gold)}
+#finale p{font-size:clamp(18px,2.2vw,22px);max-width:32em;text-shadow:0 1px 12px #0b1036}
+#toast{width:min(400px,78vw,48vh);overflow:visible}
+.gl{transform:translateY(90px);opacity:0;transition:transform .9s cubic-bezier(.3,1.7,.5,1),opacity .5s}
+.in .gl{transform:none;opacity:1}
+.spark{transform:scale(0);transition:transform .6s .55s cubic-bezier(.3,2,.5,1)}
+.in .spark{transform:scale(2.6)}
+#finale .end{margin-top:10px;font:400 clamp(25px,4.6vw,46px)/1.2 "Yeseva One",Georgia,serif}
+</style>
+<section id="finale" data-rate="2.6">
+  <svg id="toast" viewBox="0 0 480 312" aria-hidden="true"></svg>
+  <h2 class="rv">CHEERS TO 2027! 🥂</h2>
+  <p class="rv">Five friends, countless memories, and a whole new year of possibilities.</p>
+  <p class="rv">Stay happy, stay crazy and keep making memories!</p>
+  <p class="end rv">HAPPY NEW YEAR, EVERYONE! ❤️</p>
+</section>
+</main>
+<canvas id="front" aria-hidden="true"></canvas>
+
+<script>
+{
+const $ = id => document.getElementById(id), R = Math.random, TAU = Math.PI * 2;
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let seed = 27; // fixed seed, so the drawn scenery is the same on every visit
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+
+/* ---------- Drawn scenery ---------- */
+function row(base, wMin, wMax, hMin, hMax, fill, lit) {
+  let s = '', w;
+  for (let x = -10; x < 1440; x += w + 2) {
+    w = wMin + rnd() * (wMax - wMin);
+    const h = hMin + rnd() * (hMax - hMin), y = base - h, k = rnd();
+    s += `<path fill="${fill}" d="M${x} ${base}V${y}${k > .75 ? `L${x + w / 2} ${y - 26}L${x + w} ${y}` : k > .5 ? `Q${x + w / 2} ${y - 22} ${x + w} ${y}` : `H${x + w}`}V${base}Z"/>`;
+    for (let a = x + 8; a < x + w - 9; a += 12) for (let b = y + 12; b < base - 12; b += 16)
+      if (rnd() < lit) s += `<path fill="${rnd() < .8 ? '#ffd98a' : '#ff9ec0'}" opacity="${(.45 + rnd() * .5).toFixed(2)}" d="M${a.toFixed(1)} ${b.toFixed(1)}h5v7h-5z"/>`;
+  }
+  return s;
+}
+const spokes = [...Array(12)].map((_, i) => {
+  const a = i * TAU / 12, x = 845 + Math.cos(a) * 118, y = 176 + Math.sin(a) * 118;
+  return `<path d="M845 176L${x} ${y}" stroke="#c99be8" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="7" fill="${i % 2 ? '#ffd98a' : '#ff9ec0'}"/>`;
+}).join('');
+$('city').innerHTML = row(320, 44, 84, 70, 185, '#3f2378', .1)
+  + `<path d="M845 176L785 320M845 176L905 320" stroke="#c99be8" stroke-width="6"/><g class="wheel"><circle cx="845" cy="176" r="118" fill="none" stroke="#f6cf7a" stroke-width="4"/><circle cx="845" cy="176" r="98" fill="none" stroke="#c99be8" stroke-width="1.5"/>${spokes}<circle cx="845" cy="176" r="11" fill="#f6cf7a"/></g>`
+  + row(320, 38, 74, 26, 104, '#150d3c', .3);
+$('ripples').innerHTML = [...Array(70)].map(() => {
+  const y = 5 + rnd() ** 1.6 * 175, l = 12 + rnd() * 60;
+  return `<path d="M${(rnd() * 1440).toFixed()} ${y.toFixed()}h${l.toFixed()}" stroke="${rnd() < .7 ? '#f6cf7a' : '#e58ab8'}" stroke-width="2" stroke-linecap="round" opacity="${(.6 - y / 330).toFixed(2)}" style="animation-delay:${(-rnd() * 4).toFixed(1)}s"/>`;
+}).join('');
+
+const cols = ['#ffd98a', '#ff9ec0', '#c99bff', '#fff3d9'];
+let bulbs = '', wire = 'M0 10';
+for (let s = 0; s < 4; s++) {
+  const x0 = s * 280;
+  wire += `Q${x0 + 140} 110 ${x0 + 280} 10`;
+  for (let i = 1; i < 6; i++) {
+    const t = i / 6, x = x0 + 280 * t, y = 10 + 200 * t * (1 - t), c = cols[(i + s) % 4];
+    bulbs += `<path d="M${x - 3} ${y}h6v7h-6z" fill="#b87327"/><circle cx="${x}" cy="${y + 14}" r="17" fill="${c}" fill-opacity=".2" style="animation-delay:${-(i * .5 + s)}s"/><circle cx="${x}" cy="${y + 14}" r="7.5" fill="${c}" style="animation-delay:${-(i * .5 + s)}s"/>`;
+  }
+}
+$('lights').innerHTML = `<path d="${wire}" fill="none" stroke="#d99a3a" stroke-width="2"/>${bulbs}`;
+
+$('list').innerHTML = [
+  'May your dreams become reality.',
+  'May happiness find you in unexpected places.',
+  'May success follow every effort.',
+  'May you find reasons to smile every day.',
+  'May this year bring beautiful memories and unforgettable adventures.'
+].map((t, i) => `<li class="rv" style="--i:${i}"><div class="lan">${t}<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 0C15 10 25 14 25 23A12 11 0 0 1 1 23C1 16 9 12 13 0Z" fill="#f28a3c"/><path d="M13 13C14 19 19 21 19 26A6 6 0 0 1 7 26C7 22 11 19 13 13Z" fill="#fff6d6"/></svg></div></li>`).join('');
+
+$('toast').innerHTML = `<defs><linearGradient id="wine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0c4"/><stop offset="1" stop-color="#e5a23c"/></linearGradient></defs><circle cx="240" cy="70" r="150" fill="url(#ha)"/>`
+  + [-56, 56, -28, 28, 0].map((a, i) => `<g transform="translate(240 62) rotate(${a}) translate(0 38)"><g class="gl" style="transition-delay:${i * .07}s">
+    <path d="M-20 0C-22 50-19 88 0 100C19 88 22 50 20 0Z" fill="#fff" fill-opacity=".18"/>
+    <path d="M-20.500 24C-21 60-17 86 0 96C17 86 21 60 20.500 24Z" fill="url(#wine)"/>
+    <path d="M-20 0C-22 50-19 88 0 100C19 88 22 50 20 0Z" fill="none" stroke="#fff3d9" stroke-width="2.500"/>
+    <path d="M-12 8C-14 40-13 62-9 76" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+    <path d="M0 100V172M-22 175Q0 167 22 175" fill="none" stroke="#fff3d9" stroke-width="3.500" stroke-linecap="round"/>
+    <g fill="#fff"><circle cx="3" cy="78" r="2"/><circle cx="8" cy="58" r="2.500"/><circle cx="0" cy="42" r="2"/><circle cx="9" cy="34" r="1.500"/></g></g></g>`).join('')
+  + `<g transform="translate(240 62)"><use class="spark" href="#st" fill="#fff8e2"/></g>`;
+
+/* ---------- Sky: stars, gold dust, confetti, fireworks ---------- */
+const sky = $('sky'), front = $('front'), S = sky.getContext('2d'), F = front.getContext('2d');
+let W, H, rate = .3, opened = false, next = 40, frontDirty = false;
+let rockets = [], sparks = [], flashes = [], paper = [], forming = null;
+const palettes = [['#ffd98a', '#fff3d9'], ['#ff8fb8', '#ffd9e6'], ['#b98aff', '#e9dcff'], ['#8fb4ff', '#fff3d9'], ['#ffb35c', '#ffe9b0']];
+const stars = [...Array(130)].map(() => ({ x: R(), y: R() * .85, r: .5 + R() * 1.2, p: R() * TAU, big: R() < .09 }));
+const dust = [...Array(34)].map(() => ({ x: R(), y: R(), r: .8 + R() * 1.9, v: .00025 + R() * .0006, p: R() * TAU }));
+const flakes = [...Array(12)].map(() => ({ x: R(), y: R(), v: .0006 + R() * .0007, p: R() * TAU, c: cols[R() * 4 | 0] }));
+
+const glow = document.createElement('canvas'); glow.width = glow.height = 128;
+{ const g = glow.getContext('2d'), d = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  d.addColorStop(0, '#fff3d9cc'); d.addColorStop(.3, '#f6cf7a55'); d.addColorStop(1, '#f6cf7a00'); g.fillStyle = d; g.fillRect(0, 0, 128, 128); }
+
+function size() {
+  const d = Math.min(devicePixelRatio || 1, 1.75);
+  W = innerWidth; H = innerHeight;
+  for (const [c, x] of [[sky, S], [front, F]]) { c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0); }
+}
+function burst(x, y, kind, k = 1) {
+  if (sparks.length > 1100) return;
+  const p = palettes[R() * palettes.length | 0], n = W < 700 ? 60 : 88, v = (W < 700 ? 4.2 : 6) * k;
+  flashes.push({ x, y, l: 1, s: v * 44 });
+  for (let i = 0; i < n; i++) {
+    const a = i / n * TAU; let vx, vy, c = p[i % 5 ? 0 : 1], dec = .011 + R() * .007, g = .035;
+    if (kind === 'heart') { const s = v / 17; vx = 16 * Math.sin(a) ** 3 * s; vy = -(13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a)) * s; c = i % 4 ? '#ff7fa8' : '#ffe0ea'; dec = .0085; g = .012; }
+    else if (kind === 'ring') { const s = i % 3 ? v : v * .45; vx = Math.cos(a) * s; vy = Math.sin(a) * s; }
+    else { const s = v * Math.sqrt(R()) * 1.08, b = R() * TAU; vx = Math.cos(b) * s; vy = Math.sin(b) * s; if (kind === 'willow') { c = i % 4 ? '#f6cf7a' : '#fff3d9'; dec *= .6; g = .05; } }
+    sparks.push({ x, y, vx, vy, l: 1, dec, g, c, long: kind === 'willow' ? 5 : 3 });
+  }
+}
+function launch(x, y, kind, k) { rockets.push({ x, y: H + 10, ty: y, vx: (R() - .5) * .8, kind, k }); }
+const anyKind = () => ['peony', 'peony', 'ring', 'willow'][R() * 4 | 0];
+function confetti(x, y, dir, n) {
+  for (let i = 0; i < n; i++) { const a = dir + (R() - .5) * 1.3, v = 6 + R() * 13;
+    paper.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: R() * TAU, w: .1 + R() * .2, s: 5 + R() * 5, c: ['#f6cf7a', '#ff8fb8', '#b98aff', '#fff3d9', '#8fb4ff'][i % 5], l: 1 }); }
+}
+function star4(c, x, y, r) { c.beginPath(); c.moveTo(x, y - r); c.quadraticCurveTo(x, y, x + r, y); c.quadraticCurveTo(x, y, x, y + r); c.quadraticCurveTo(x, y, x - r, y); c.quadraticCurveTo(x, y, x, y - r); c.fill(); }
+
+function step(dt, t) {
+  if ((next -= dt * rate) < 0) { next = 34 + R() * 40; launch(W * (.08 + R() * .84), H * (.1 + R() * .36), anyKind(), .75 + R() * .5); }
+  rockets = rockets.filter(r => { r.y -= Math.max(3, (r.y - r.ty) * .045) * dt; r.x += r.vx * dt; if (r.y > r.ty + 4) return 1; burst(r.x, r.y, r.kind, r.k); });
+  const drag = .968 ** dt;
+  sparks = sparks.filter(p => { p.vx *= drag; p.vy = p.vy * drag + p.g * dt; p.x += p.vx * dt; p.y += p.vy * dt; return (p.l -= p.dec * dt) > 0; });
+  flashes = flashes.filter(f => (f.l -= .045 * dt) > 0);
+  paper = paper.filter(p => { p.vx *= .975 ** dt; p.vy = p.vy * .975 ** dt + .16 * dt; p.x += (p.vx + Math.sin(p.r) * .6) * dt; p.y += p.vy * dt; p.r += p.w * dt; return p.y < H + 20 && (p.l -= .0035 * dt) > 0; });
+  for (const d of dust) { d.y -= d.v * dt; if (d.y < -.02) { d.y = 1.02; d.x = R(); } }
+  for (const f of flakes) { f.y += f.v * dt; if (f.y > 1.03) { f.y = -.03; f.x = R(); } }
+}
+function draw(t) {
+  S.clearRect(0, 0, W, H);
+  S.fillStyle = '#fff3d9';
+  for (const s of stars) { S.globalAlpha = .3 + .6 * Math.abs(Math.sin(t / 1400 + s.p)); s.big ? star4(S, s.x * W, s.y * H, 7) : S.fillRect(s.x * W, s.y * H, s.r * 1.5, s.r * 1.5); }
+  S.globalCompositeOperation = 'lighter';
+  S.lineCap = 'round';
+  for (const f of flashes) { S.globalAlpha = f.l * .8; S.drawImage(glow, f.x - f.s / 2, f.y - f.s / 2, f.s, f.s); }
+  S.lineWidth = 2.2;
+  for (const p of sparks) { S.globalAlpha = Math.min(1, p.l * 1.5) * (p.l < .35 ? .45 + R() * .55 : 1); S.strokeStyle = p.c; S.beginPath(); S.moveTo(p.x, p.y); S.lineTo(p.x - p.vx * p.long - .1, p.y - p.vy * p.long); S.stroke(); }
+  S.strokeStyle = '#ffe9b0'; S.globalAlpha = .85;
+  for (const r of rockets) { S.beginPath(); S.moveTo(r.x, r.y); S.lineTo(r.x - r.vx * 5, r.y + 24); S.stroke(); }
+  S.globalCompositeOperation = 'source-over';
+  for (const d of dust) { S.globalAlpha = .3 + .55 * Math.abs(Math.sin(t / 900 + d.p)); const x = d.x * W + Math.sin(t / 2600 + d.p) * 22, s = d.r * 9; S.drawImage(glow, x - s, d.y * H - s, s * 2, s * 2); }
+  S.globalAlpha = .7;
+  if (opened) for (const f of flakes) { S.fillStyle = f.c; S.save(); S.translate(f.x * W + Math.sin(t / 1500 + f.p) * 26, f.y * H); S.rotate(t / 1300 + f.p); S.scale(1, Math.sin(t / 420 + f.p)); S.fillRect(-4, -2.5, 8, 5); S.restore(); }
+  S.globalAlpha = 1;
+
+  if (!paper.length && !forming && !frontDirty) return;
+  F.clearRect(0, 0, W, H);
+  frontDirty = !!(paper.length || forming);
+  for (const p of paper) { F.globalAlpha = Math.min(1, p.l * 2.5); F.fillStyle = p.c; F.save(); F.translate(p.x, p.y); F.rotate(p.r * .6); F.scale(1, Math.cos(p.r * 1.7)); F.fillRect(-p.s / 2, -p.s / 3, p.s, p.s * .66); F.restore(); }
+  if (forming) drawForming(t);
+  F.globalAlpha = 1;
+}
+
+/* Sparks fly out of one firework and settle into the shape of the year. */
+function formYear() {
+  const pts = [], cs = getComputedStyle($('year')), gap = W < 700 ? 5 : 9;
+  for (const el of $('year').children) {
+    const b = el.getBoundingClientRect(), c = document.createElement('canvas');
+    c.width = Math.ceil(b.width); c.height = Math.ceil(b.height);
+    const g = c.getContext('2d', { willReadFrequently: true });
+    g.font = `${cs.fontSize} ${cs.fontFamily}`;
+    const m = g.measureText(el.textContent), up = m.fontBoundingBoxAscent, dn = m.fontBoundingBoxDescent;
+    g.fillText(el.textContent, 0, (b.height - up - dn) / 2 + up);
+    const px = g.getImageData(0, 0, c.width, c.height).data;
+    for (let y = 0; y < c.height; y += gap) for (let x = 0; x < c.width; x += gap)
+      if (px[(y * c.width + x) * 4 + 3] > 128) pts.push({ x: b.left + x, y: b.top + y + scrollY, a: R() * TAU, d: 60 + R() * Math.min(W, 900) * .4, w: R() * .22, c: ['#ffe9b0', '#f6cf7a', '#fff8e2'][R() * 3 | 0] });
+  }
+  forming = { pts, t0: 0 };
+}
+function drawForming(t) {
+  forming.t0 ||= t;
+  const u = (t - forming.t0) / 2300, cx = W / 2, cy = H * .36;
+  if (u > .74) document.body.classList.add('formed');
+  if (u > 1.25) { forming = null; return; }
+  const fade = u > .85 ? Math.max(0, 1 - (u - .85) / .4) : 1;
+  for (const p of forming.pts) {
+    const o = 1 - (1 - Math.min(1, u / .3)) ** 3, k = Math.min(1, Math.max(0, (u - .22 - p.w) / .45)), e = k * k * (3 - 2 * k);
+    const x = (cx + Math.cos(p.a) * p.d * o) * (1 - e) + p.x * e, y = (cy + Math.sin(p.a) * p.d * o + u * 40) * (1 - e) + (p.y - scrollY) * e;
+    F.globalAlpha = fade * (.65 + R() * .35); F.fillStyle = p.c;
+    F.beginPath(); F.arc(x, y, W < 700 ? 1.4 : 2.1, 0, TAU); F.fill();
+  }
+}
+
+let last = 0;
+function loop(t) { const dt = Math.min(3, (t - last) / 16.67 || 1); last = t; step(dt, t); draw(t); requestAnimationFrame(loop); }
+function photoStill() { sparks = []; flashes = []; burst(W * .18, H * .2, 'peony'); burst(W * .82, H * .16, 'willow'); burst(W * .6, H * .4, 'ring', .7); for (let i = 0; i < 26; i++) step(1, 0); rockets = []; flashes = []; draw(500); }
+
+size();
+addEventListener('resize', () => { const w = W, h = H; if (innerWidth === w && Math.abs(innerHeight - h) < 2) return; size(); if (still) photoStill(); });
+still ? photoStill() : requestAnimationFrame(loop);
+
+/* ---------- Opening the surprise ---------- */
+$('openBtn').addEventListener('click', async () => {
+  if (opened) return;
+  opened = true;
+  $('gate').classList.add('open');
+  if (!still) { confetti(W / 2, H * .42, -Math.PI / 2, W < 700 ? 70 : 130); burst(W / 2, H * .3, 'peony', 1.2); }
+  await Promise.race([document.fonts.load('100px "Yeseva One"', '2027!'), new Promise(r => setTimeout(r, 1500))]).catch(() => {});
+  setTimeout(() => {
+    $('main').inert = false;
+    document.body.classList.remove('shut');
+    document.body.classList.add('lit');
+    scrollTo(0, 0);
+    $('title').focus({ preventScroll: true });
+    watch();
+    if (still) return document.body.classList.add('formed');
+    formYear();
+    setTimeout(() => document.body.classList.add('formed'), 3200); // safety net
+    [.16, .84, .3, .72].forEach((x, i) => setTimeout(() => launch(W * x, H * (.12 + i % 2 * .1), anyKind(), 1.1), 1400 + i * 320));
+  }, still ? 0 : 950);
+});
+
+/* ---------- Scrolling ---------- */
+addEventListener('scroll', () => {
+  document.body.classList.toggle('scrolled', scrollY > 80);
+}, { passive: true });
+
+function watch() {
+  const shown = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); shown.unobserve(e.target); } }, { threshold: .15, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv,#fig,#toast').forEach(e => shown.observe(e));
+  const where = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { rate = +e.target.dataset.rate; if (e.target.id === 'finale') grand(); } }, { rootMargin: '-50% 0px -50% 0px' });
+  document.querySelectorAll('[data-rate]').forEach(e => where.observe(e));
+}
+let lastShow = -1e9;
+function grand() {
+  if (still || performance.now() - lastShow < 12000) return;
+  lastShow = performance.now();
+  confetti(0, H * .75, -1.05, 60); confetti(W, H * .75, -2.1, 60);
+  for (let i = 0; i < 12; i++) setTimeout(() => launch(W * (i % 2 ? .95 - i * .035 : .05 + i * .035), H * (.1 + R() * .28), i % 3 ? 'willow' : 'ring', 1 + R() * .3), 300 + i * 260);
+  setTimeout(() => launch(W / 2, H * .24, 'heart', 1.35), 3700);
+}
+}
+</script>
+</body>
+</html>
